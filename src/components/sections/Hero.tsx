@@ -219,7 +219,7 @@ export function Hero() {
           className="absolute inset-x-0 bottom-0 z-10 flex flex-col items-start gap-5 px-6 pb-24 md:px-12 md:pb-28"
           style={{ transition: "opacity 80ms linear" }}
         >
-          <EyebrowBadge>SYSTEM ONLINE // STARK WEB SOLUTIONS</EyebrowBadge>
+          <EyebrowBadge>SYSTEM ONLINE // WEBSUTRA</EyebrowBadge>
           <h1 className="max-w-[14ch] font-sans text-5xl font-semibold leading-[0.95] tracking-tighter text-foreground md:text-7xl lg:text-8xl">
             We build
             <br />
@@ -303,15 +303,17 @@ export function Hero() {
                   visible ? "translate-y-0 opacity-100" : "translate-y-5 opacity-0"
                 }`}
               >
-                <blockquote className="font-sans text-xl font-medium leading-snug tracking-tight text-foreground">
-                  &ldquo;{d.quote}&rdquo;
-                </blockquote>
-                <figcaption className="mt-4 flex items-center justify-between">
-                  <span className="font-sans text-sm text-zinc-300">{d.speaker}</span>
+                <h3 className="font-sans text-xl font-semibold leading-snug tracking-tight text-foreground">
+                  {d.title}
+                </h3>
+                <p className="mt-3 font-sans text-sm leading-relaxed text-zinc-400">
+                  {d.description}
+                </p>
+                <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-4">
                   <span className="font-mono text-[10px] uppercase tracking-[0.24em] text-accent">
-                    {d.film}
+                    {d.category}
                   </span>
-                </figcaption>
+                </div>
               </figure>
             </div>
           );
@@ -329,17 +331,17 @@ export function Hero() {
                     : "translate-y-4 opacity-0"
                 }`}
               >
-                <blockquote className="font-sans text-base font-medium leading-snug text-foreground">
-                  &ldquo;{d.quote}&rdquo;
-                </blockquote>
-                <figcaption className="mt-3 flex items-center justify-between">
-                  <span className="font-sans text-xs text-zinc-300">
-                    {d.speaker}
-                  </span>
+                <h3 className="font-sans text-base font-semibold leading-snug text-foreground">
+                  {d.title}
+                </h3>
+                <p className="mt-2 font-sans text-xs leading-relaxed text-zinc-400">
+                  {d.description}
+                </p>
+                <div className="mt-4 flex items-center justify-between border-t border-white/10 pt-3">
                   <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-accent">
-                    {d.film}
+                    {d.category}
                   </span>
-                </figcaption>
+                </div>
               </figure>
             );
           })}

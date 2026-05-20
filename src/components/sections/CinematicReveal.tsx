@@ -230,22 +230,22 @@ export function CinematicReveal() {
               className="font-sans text-4xl font-semibold leading-[0.98] tracking-tighter text-foreground md:text-6xl lg:text-7xl"
               style={{ transition: "opacity 240ms ease-out" }}
             >
-              I am
+              Let's Market
               <br />
-              <span className="text-accent">Inevitable.</span>
+              <span className="text-accent">Your Business.</span>
             </h2>
             <h2
               ref={h2IronManRef}
               className="absolute inset-0 font-sans text-4xl font-semibold leading-[0.98] tracking-tighter text-foreground md:text-6xl lg:text-7xl"
               style={{ opacity: 0, transition: "opacity 240ms ease-out" }}
             >
-              And I am
+              Websutra
               <br />
-              <span className="text-accent">Iron Man.</span>
+              <span className="text-accent">Strategies.</span>
             </h2>
           </div>
           <p className="max-w-[42ch] font-sans text-sm leading-relaxed text-zinc-400 md:text-base">
-            Endgame &mdash; the snap heard across the universe. J.A.R.V.I.S. held the last frame so we could rebuild from it.
+            Partner with us to gain exposure, elevate your brand, and convert visitors into loyal clients.
           </p>
         </div>
 
@@ -354,13 +354,26 @@ export function CinematicReveal() {
           <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-accent">
             Next &mdash; engage
           </span>
-          <a
-            href="#systems"
-            className="pointer-events-auto inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-5 py-2.5 font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-foreground backdrop-blur-md transition-all duration-200 hover:bg-white/[0.12] active:translate-y-[1px]"
-          >
-            Open diagnostics
-            <span aria-hidden>&darr;</span>
-          </a>
+          <div className="flex flex-col sm:flex-row gap-3">
+            <a
+              href="/about"
+              className="pointer-events-auto inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-5 py-2.5 font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-foreground backdrop-blur-md transition-all duration-200 hover:bg-white/[0.12] active:translate-y-[1px]"
+            >
+              About Us
+            </a>
+            <a
+              href="/services"
+              className="pointer-events-auto inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-5 py-2.5 font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-foreground backdrop-blur-md transition-all duration-200 hover:bg-white/[0.12] active:translate-y-[1px]"
+            >
+              Services
+            </a>
+            <a
+              href="/portfolio"
+              className="pointer-events-auto inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-5 py-2.5 font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-foreground backdrop-blur-md transition-all duration-200 hover:bg-white/[0.12] active:translate-y-[1px]"
+            >
+              Portfolio
+            </a>
+          </div>
         </div>
 
         {!loaded && (
